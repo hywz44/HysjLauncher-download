@@ -10,7 +10,7 @@
     "https://gitee.com/ParkWangzai/HysjLauncher/releases/download/4.1.0/HysjLauncher-4.1.0.exe",
     "https://github.com/hywz44/HysjLauncher-download/releases/download/4.1.0/HysjLauncher-4.1.0.exe"
   ],
-  "fallbackPageUrl": "https://gyfox.pubnar.com/",
+  "fallbackPageUrl": "https://naruto-wangzai.lanzouu.com/ipUKs4kp6iuj",
   "publishedAt": "2026-12-24T14:10:33Z",
   "releaseNotes": "1. 更新內建 Flash 元件，CPU 佔用率更低，並修復 Win11 畫面縮放與進遊戲首幀焦點問題\n2. 設定新增「最小化幀率」選項，支援低幀省電檔位，降低後台多開功耗\n3. 重構遊戲內「自動出售」功能，新增統計／日誌折疊面板\n4. 優化遊戲連線自動重試與系統代理相容性，減少卡載入與連線失敗\n5. 修復斷線重載時視窗標題未重置與記憶體殘留等問題",
   "releaseNotesI18n": {
