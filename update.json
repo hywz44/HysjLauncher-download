@@ -1,21 +1,21 @@
 {
-  "latestVersion": "4.1.0",
+  "latestVersion": "4.1.1",
   "minVersion": "4.0.0",
   "blockedVersions": [],
   "forceUpdate": true,
   "forceReason": "",
-  "fileSize": 2274816,
-  "sha256": "44690c47325b944e51e4f40bf233f09f8a442cacd8559fc10101d588bc6a1245",
+  "fileSize": 2333184,
+  "sha256": "23c7de5104a621b3d57aeba7749ba68bf2025bf1fc487f1a049ee3e9fa0632ce",
   "downloadUrls": [
-    "https://gitee.com/ParkWangzai/HysjLauncher/releases/download/4.1.0/HysjLauncher-4.1.0.exe",
-    "https://github.com/hywz44/HysjLauncher-download/releases/download/4.1.0/HysjLauncher-4.1.0.exe"
+    "https://gitee.com/ParkWangzai/HysjLauncher/releases/download/4.1.1/HysjLauncher-4.1.1.exe",
+    "https://github.com/hywz44/HysjLauncher-download/releases/download/4.1.1/HysjLauncher-4.1.1.exe"
   ],
-  "fallbackPageUrl": "https://naruto-wangzai.lanzouu.com/ipUKs4kp6iuj",
-  "publishedAt": "2026-12-24T14:10:33Z",
-  "releaseNotes": "1. 更新內建 Flash 元件，CPU 佔用率更低，並修復 Win11 畫面縮放與進遊戲首幀焦點問題\n2. 設定新增「最小化幀率」選項，支援低幀省電檔位，降低後台多開功耗\n3. 重構遊戲內「自動出售」功能，新增統計／日誌折疊面板\n4. 優化遊戲連線自動重試與系統代理相容性，減少卡載入與連線失敗\n5. 修復斷線重載時視窗標題未重置與記憶體殘留等問題",
+  "fallbackPageUrl": "https://naruto-wangzai.lanzouu.com/s/HysjLauncher",
+  "publishedAt": "2026-12-27T10:23:21Z",
+  "releaseNotes": "1. 優化遊戲網路連線與相容性，解決部分電腦因嚴格的安全環境導致無法正常使用的問題\n2. 修復自動出售偶爾一直顯示「[出售中]」無法賣出的問題；未解鎖出售時會在面板提示並提供「手動解鎖」按鈕\n3. 遊戲畫面右鍵選單新增「隨身倉庫」「隨身藥店」快捷入口，並優化自動出售提示的數量高亮顯示\n4. 修復部分電腦長時間遊戲後下拉選單展開異常問題，提升介面彈窗穩定性",
   "releaseNotesI18n": {
-    "zh-Hans": "1. 更新内置 Flash 组件，CPU 占用率更低，并修复 Win11 画面缩放与进游戏首帧焦点问题\n2. 设置新增「最小化帧率」选项，支持低帧省电档位，降低后台多开功耗\n3. 重构游戏内「自动出售」功能，新增统计/日志折叠面板\n4. 优化游戏连接自动重试与系统代理兼容性，减少卡加载与连接失败\n5. 修复断线重载时窗口标题未重置与内存残留等问题",
-    "zh-Hant": "1. 更新內建 Flash 元件，CPU 佔用率更低，並修復 Win11 畫面縮放與進遊戲首幀焦點問題\n2. 設定新增「最小化幀率」選項，支援低幀省電檔位，降低後台多開功耗\n3. 重構遊戲內「自動出售」功能，新增統計／日誌折疊面板\n4. 優化遊戲連線自動重試與系統代理相容性，減少卡載入與連線失敗\n5. 修復斷線重載時視窗標題未重置與記憶體殘留等問題",
-    "en": "1. Updated built-in Flash component with lower CPU usage, fixing Win11 scaling and initial focus issues\n2. Added \"Minimized FPS\" setting with low-FPS power-saving presets to reduce background multi-instance CPU usage\n3. Rebuilt in-game Auto-Sell with a collapsible stats/log tracking panel\n4. Improved game connection auto-retry and system proxy compatibility to reduce loading stalls\n5. Fixed window title reset and memory cleanup on disconnect or reload"
+    "zh-Hans": "1. 优化游戏网络连接与兼容性，解决部分电脑因严格的安全环境导致无法正常使用的问题\n2. 修复自动出售偶尔一直显示「[出售中]」无法卖出的问题；未解锁出售时会在面板提示并提供「手动解锁」按钮\n3. 游戏画面右键菜单新增「随身仓库」「随身药店」快捷入口，并优化自动出售提示的数量高亮显示\n4. 修复部分电脑长时间游戏后下拉菜单展开异常问题，提升界面弹窗稳定性",
+    "zh-Hant": "1. 優化遊戲網路連線與相容性，解決部分電腦因嚴格的安全環境導致無法正常使用的問題\n2. 修復自動出售偶爾一直顯示「[出售中]」無法賣出的問題；未解鎖出售時會在面板提示並提供「手動解鎖」按鈕\n3. 遊戲畫面右鍵選單新增「隨身倉庫」「隨身藥店」快捷入口，並優化自動出售提示的數量高亮顯示\n4. 修復部分電腦長時間遊戲後下拉選單展開異常問題，提升介面彈窗穩定性",
+    "en": "1. Improved game network connectivity and compatibility, resolving issues on PCs with strict security environments\n2. Fixed an issue where Auto-Sell items could stay stuck on \"[Selling]\"; added a panel notice with a \"Manual Unlock\" button when selling is not yet unlocked\n3. Added Portable Storage and Portable Medicine shortcuts to the game right-click menu, and improved Auto-Sell notice formatting with highlighted quantities\n4. Fixed dropdown menu display issues after long play sessions on some PCs and improved popup stability"
   }
 }
